@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #111;
+  color: #f9f9f9;
+}
+
+header {
+  background: #222;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 2px solid #444;
+}
+
+main {
+  padding: 20px;
+}
+
+h1, h2 {
+  color: #00d1ff;
+}
+
+.ad-section {
+  margin: 20px 0;
+}
+
+.ad-box {
+  background: #1a1a1a;
+  border: 1px dashed #555;
+  padding: 10px;
+  margin: 10px 0;
+  text-align: center;
+}
+
+.ad-box img {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+footer {
+  background: #222;
+  text-align: center;
+  padding: 10px;
+  margin-top: 40px;
+  border-top: 2px solid #444;
+  font-size: 0.9em;
+}
